@@ -20,3 +20,5 @@ EXPOSE 8080
 
 # Rodar o JAR
 CMD ["java", "-jar", "app.jar"]
+
+
